@@ -94,6 +94,8 @@ mongosh --version
 # Installation de mongoDB
 #################################################################################
 
+https://hub.docker.com/r/mongodb/mongodb-community-server/tags
+
 docker pull mongodb/mongodb-community-server:latest
 #Premier lancement de la commande, il télécharge mongoDB
   --> latest: Pulling from mongodb/mongodb-community-server
